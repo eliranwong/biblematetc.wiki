@@ -54,28 +54,19 @@ echo "alias biblemate tc='$HOME/biblematetc/bin/biblematetc'" >> .zprofile
 bmtc
 ```
 
-3. 當 BibleMate AI 第一次打開時，因為 AI 供應端還沒有設定所以還不能運作，先輸入 `Yes` 進行設定
-
-<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/d921ba4c-dcd7-46b1-a000-4d01f21e3886" />
-
-4. 允許 Terminal app 連接網絡
+3. 允許 Terminal app 連接網絡
 
 <img width="372" height="360" alt="Image" src="https://github.com/user-attachments/assets/667f10d0-075c-478b-a2f5-717b7decd936" />
 
-5. 若在第 5 行，找出 `DEFAULT_AI_BACKEND` 那行，然後如下圖輸入 `DEFAULT_AI_BACKEND=googleai`
+4. 輸入在第一步申請的 Google Gemini API Key:
 
-<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/27eaaaa4-d31e-4fc6-ad28-9fafb141bf68" />
+如果不想一個個字打進去，可以把 API Key 先複製 Copy，`然後按 Command+V` 貼上 Paste 這裏：
 
-6. 若在第 99 行，找出 `GOOGKEAI_API_KEY` 那行，然後如下圖輸入 `GOOGKEAI_API_KEY=xxxxxxxxxxxxxxxxx`, 你需要把 `xxxxxxxxxxxxxxxxx` 取代為你在第一步申請的 Gemini API Key 。如果你有數個 API Keys，就如下圖用 `,` 隔開，例如 `xxxxxxxxxxxxxxxxx,xxxxxxxxxxxxxxxxx,xxxxxxxxxxxxxxxxx`
+<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/ee882eae-514f-4406-95cf-a40d1fe632ac" />
 
-<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/8293a429-69bb-4fd3-aa72-e8da44ab11b5" />
+<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/6520bcbf-ee7d-4727-8c1d-2fb36b7e3a69" />
 
-7. 按 `File` -> `Save` 儲存設定
-
-<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/6f82cc28-140e-4ca1-9d05-130f99e48015" />
-
-
-<img width="1002" height="697" alt="Image" src="https://github.com/user-attachments/assets/e8ac4e3c-fbe8-4500-8356-123034040c85" />
+<img width="890" height="124" alt="Image" src="https://github.com/user-attachments/assets/92332717-0011-4504-8bbc-f0b38721e63f" />
 
 ## 備註
 
