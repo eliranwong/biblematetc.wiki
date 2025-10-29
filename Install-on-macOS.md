@@ -1,4 +1,14 @@
-# 第一步 - 申請 Google Gemini API Keys（免費）
+# 在 macOS 上安裝 MateMate AI 中文版
+
+BibleMate AI 支援 十多個 AI 供應端，如 OpenAI, Google Gemini, xAI, Groq ... 等。這頁介紹其中一個方法，既免費又可以在一般的電腦配備上安裝。
+
+BibleMate AI 支援在 Windows 11, macOS, linux, ChromeOS, Android 上運作，基本的步驟離不開下面三個：
+
+1. 登記 AI 供應雲端服務（如果有好的電腦配備，可以免去這步）
+2. 安裝 Python 3.8-3.12（Linux 系統一般都預設安裝了 python，或可免這步）
+3. 安裝 BibleMate AI
+
+## 第一步 - 申請 Google Gemini API Keys（免費）
 
 1. 開啟網站 https://aistudio.google.com ，然後選擇 `Get Started` ，並使用你個人的 Google Account 登入<img width="1281" height="461" alt="Image" src="https://github.com/user-attachments/assets/e9a54d02-c245-4331-9de2-0764e94bc561" />
 
@@ -23,7 +33,7 @@
 * 可以不用理會 Billing，因為 Google 提供免費 Free Tier 使用。
 * Free Tier 多用時會有 rate limit 限制，建議如果一家幾口一起使用，多用幾個不同成員的 Google Accounts 分別申請多幾個 API Keys。
 
-# 第二步 - 安裝 python 
+## 第二步 - 安裝 python 
 
 1. 開啓 [https://python.org](https://python.org) ，選擇 `Downloads` -> `macOS`，切勿直接下載 3.14 版本，BibleMate AI 目前只支援 python versions 3.9-3.12
 <img width="1503" height="660" alt="Image" src="https://github.com/user-attachments/assets/81f0eb85-20ea-4480-8ff5-17c0d4dac0e6" />
@@ -36,7 +46,7 @@
 
 <img width="732" height="556" alt="Image" src="https://github.com/user-attachments/assets/7bed2aea-a381-4fa3-b7b9-c1582b88e3e3" />
 
-# 第三步 - 安裝 BibleMate AI 中文版
+## 第三步 - 安裝 BibleMate AI 中文版
 
 1. 開啟 `Terminal` app （`Applications` -> `Utilities` -> `Terminal`）
 
